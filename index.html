@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOVA | Stopwatch</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">NOVA<span>.</span></a>
+        <span class="nav-label">TIME MANAGEMENT TOOL</span>
+    </header>
+
+    <main class="container">
+
+        <div class="intro">
+            <p class="eyebrow">PRECISION / CONTROL / TIME</p>
+            <h1>Every second <span>counts.</span></h1>
+            <p class="subtitle">
+                A simple and precise stopwatch designed to track every moment.
+            </p>
+        </div>
+
+        <section class="stopwatch-card">
+
+            <div class="timer-heading">
+                <span class="status-dot" id="statusDot"></span>
+                <span id="statusText">READY TO START</span>
+            </div>
+
+            <div class="timer-display" id="display" aria-live="off">
+                <span id="hours">00</span><small>:</small><span id="minutes">00</span><small>:</small><span id="seconds">00</span><small class="decimal">.</small><span class="centiseconds" id="centiseconds">00</span>
+            </div>
+
+            <p class="timer-caption">HH : MM : SS : CS</p>
+
+            <div class="controls">
+                <button class="btn btn-start" id="startBtn">▶️ Start</button>
+                <button class="btn btn-pause" id="pauseBtn" disabled>Ⅱ Pause</button>
+                <button class="btn btn-lap" id="lapBtn" disabled>＋ Lap</button>
+                <button class="btn btn-reset" id="resetBtn" disabled>↻ Reset</button>
+            </div>
+
+            <div class="lap-section">
+
+                <div class="lap-heading">
+                    <h2>Lap History</h2>
+                    <span id="lapCount">0 LAPS</span>
+                </div>
+
+                <div class="lap-list" id="lapList">
+                    <div class="empty-state" id="emptyState">
+                        <span>◷</span>
+                        <p>No laps recorded yet.</p>
+                        <small>Start the stopwatch and record your first lap.</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <p class="footer-note">
+            DESIGNED FOR PRECISION <span>•</span> NOVA STUDIO
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
